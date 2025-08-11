@@ -34,7 +34,7 @@ export default function Edit({ attributes, setAttributes }) {
       ? currentPath.split("/wp-content/")[0]
       : "";
 
-    return `${currentOrigin}${wpPath}/brantt_240914_zadtestdev/wp-content/themes/codeck/assets/img/${imagePath}`;
+    return `${currentOrigin}${wpPath}/wp-content/themes/codeck/assets/img/${imagePath}`;
   };
 
   // Get featured image URL from post data
