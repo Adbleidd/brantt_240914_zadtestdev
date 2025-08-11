@@ -1,0 +1,52 @@
+{
+  "apiVersion": 3,
+  "name": "codeck/latest-posts",
+  "title": "Latest Posts",
+  "description": "Displays 4 most recent blog posts with customizable title, subtitle, and button.",
+  "category": "widgets",
+  "icon": "excerpt-view",
+  "textdomain": "codeck",
+  "editorScript": "file:../../../build/latest-posts.js",
+  "style": "file:../../../build/style-latest-posts.css",
+  "editorStyle": "file:../../../build/style-latest-posts.css",
+  "render": "file:./render.php",
+  "keywords": ["posts", "blog", "latest", "recent", "articles"],
+  "example": {
+    "attributes": {
+      "title": "Latest Blog Posts",
+      "subtitle": "Stay Updated",
+      "buttonText": "View All Posts",
+      "buttonUrl": "/blog"
+    }
+  },
+  "attributes": {
+    "subtitle": {
+      "type": "string",
+      "default": "Subtitle"
+    },
+    "title": {
+      "type": "string",
+      "default": "Title"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "View all posts"
+    },
+    "buttonUrl": {
+      "type": "string",
+      "default": "/blog"
+    },
+    "order": {
+      "type": "string",
+      "default": "DESC"
+    }
+  },
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  }
+}
